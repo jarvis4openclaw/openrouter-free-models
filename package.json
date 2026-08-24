@@ -1,0 +1,30 @@
+{
+  "name": "openrouter-free-models-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone tracker page for top-tier free models on OpenRouter, kept fresh by a Hermes Agent cron job.",
+  "scripts": {
+    "dev": "vite --port 3999",
+    "build": "vite build",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "hono": "^4.6.0",
+    "lucide-react": "^0.563.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-router-dom": "^7.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.12",
+    "typescript": "^5",
+    "vite": "^8.0.16"
+  }
+}
